@@ -1,0 +1,2 @@
+ALTER TABLE etl_runs
+ADD COLUMN removed_count INTEGER NOT NULL DEFAULT 0;
