@@ -83,11 +83,11 @@ def run_pipeline(
                 detect_removals=(limit is None),
             )
 
-        event_count = load_tariff_events(
-            connection=connection,
-            events=load_result["events"],
-            run_id=run_id,
-        )
+            event_count = load_tariff_events(
+                connection=connection,
+                events=load_result["events"],
+                run_id=run_id,
+            )
 
         logger.info(
             "Eventos persistidos | run_id=%s | event_count=%s",
